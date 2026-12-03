@@ -240,7 +240,7 @@
     <div class="legal">
       <header class="doc-head">
         <h1 class="page-title">Privacy Policy</h1>
-        <p class="updated">Last updated: 25 November 2026</p>
+        <p class="updated">Last updated: 3 December 2026</p>
       </header>
       <div class="doc-body">
 
@@ -251,6 +251,7 @@
       <ul>
         <li>Your name, either typed by you or supplied once by Apple or Google when you use social sign-in</li>
         <li>Your email address, from the account you sign up with</li>
+        <li>How you heard about Stache, if you choose to tell us when you sign up: a pick from a short list, or a short note if you choose Other</li>
       </ul>
       <p>Financial information you enter:</p>
       <ul>
@@ -274,6 +275,14 @@
         <li><strong>Monthly statements.</strong> Statement PDFs are generated on your device and shared using your phone's own share sheet. We never receive a copy.</li>
       </ul>
 
+      <h2>Device permissions</h2>
+      <p>Stache asks for these permissions on your phone, each only when you first use the feature:</p>
+      <ul>
+        <li><strong>Camera</strong>, to photograph a receipt or take a profile photo. The photo is processed as described above and the camera is never used in the background.</li>
+        <li><strong>Photos</strong>, chosen through your phone's own picker when you add an existing receipt image or profile photo. Stache sees only the image you pick, never your library.</li>
+        <li><strong>Notifications</strong>, for the daily reminder, budget alerts and the weekly summary you can turn on in Profile. These are scheduled on your phone itself. Stache has no push notification server and never sends you a notification from the internet.</li>
+      </ul>
+
       <h2>How we store it</h2>
       <p>The data listed above under account, financial and usage information is stored using Supabase, a cloud infrastructure provider, in data centres located in the EU (Frankfurt, Germany). Data is encrypted in transit and at rest, and access is restricted to your own account by database-level security rules.</p>
 
@@ -282,24 +291,26 @@
 
       <p id="analytics"><strong>PostHog</strong>. We use PostHog for product analytics, to understand which features are used and where people get stuck. PostHog processes this data on servers in the United States. PostHog records your approximate location (city and country), worked out from your IP address, to help us understand where Stache is used. The only identifier attached to an event is your Stache account ID: no name, email address, merchant, note text or monetary amount is ever included. Events record actions and categories only, such as that an expense was added and which category it used, that a paywall was shown, or that a purchase completed. Session recording is disabled, and automatic capture of taps and screen views is disabled. The website uses PostHog for anonymous page views and button clicks, without cookies.</p>
 
-      <p id="crash-reports"><strong>Sentry</strong> (Functional Software, Inc.). We use Sentry for crash and error reporting. When the app crashes or hits an error, we send a technical report so we can find and fix the bug: your device model, iOS version and app version, the error itself and where in the code it happened, and a random account ID. Reports do not include your expenses, amounts, merchants, receipt photos, name or email address, and we have turned off IP address storage. Sentry stores this data in its EU region.</p>
+      <p id="crash-reports"><strong>Sentry</strong> (Functional Software, Inc.). We use Sentry for crash and error reporting. When the app crashes or hits an error, we send a technical report so we can find and fix the bug: your device model, operating system version (iOS or Android) and app version, the error itself and where in the code it happened, and a random account ID. Reports do not include your expenses, amounts, merchants, receipt photos, name or email address, and we have turned off IP address storage. Sentry stores this data in its EU region.</p>
 
-      <p><strong>RevenueCat</strong>. We use RevenueCat to manage Stache Premium subscriptions. RevenueCat receives your purchase and subscription status, identified only by your Stache account ID. We do not send your name or email address to RevenueCat. Your payment card details are handled entirely by Apple and are never shared with RevenueCat or with us.</p>
+      <p><strong>RevenueCat</strong>. We use RevenueCat to manage Stache Premium subscriptions. RevenueCat receives your purchase and subscription status, identified only by your Stache account ID. We do not send your name or email address to RevenueCat. Your payment card details are handled entirely by Apple or Google, depending on where you subscribed, and are never shared with RevenueCat or with us.</p>
 
-      <p><strong>Apple</strong>. Apple processes all payments for Stache Premium. If you use Sign in with Apple, Apple provides your name and email address, and you may choose to hide your real address behind Apple's private relay service, in which case we never see it.</p>
+      <p><strong>Apple</strong>. On iPhone, Apple processes payments for Stache Premium through your Apple Account. If you use Sign in with Apple, Apple provides your name and email address, and you may choose to hide your real address behind Apple's private relay service, in which case we never see it.</p>
+
+      <p><strong>Google Play</strong>. On Android, Google processes payments for Stache Premium through your Google account. Google tells RevenueCat, and so us, only whether a purchase or subscription is active.</p>
 
       <p><strong>Google Sign-In</strong>. If you sign in with Google, Google provides your name and email address to create your account.</p>
 
       <p><strong>Resend</strong>. We use Resend to send account emails: the 6-digit code that confirms your email address when you sign up, and the code that lets you reset your password. Resend receives your email address and the content of those emails, and nothing else about you.</p>
 
       <h2>Subscription data</h2>
-      <p>Payment processing for Stache Premium is handled entirely by Apple. We do not receive, process, or store your payment card details or any other payment information. We store only whether your subscription is currently active.</p>
+      <p>Payment processing for Stache Premium is handled entirely by Apple on iPhone and by Google Play on Android. We do not receive, process, or store your payment card details or any other payment information. We store only whether your subscription is currently active.</p>
 
       <h2>Your rights</h2>
-      <p>You can delete your account and all associated data at any time directly from within the app (Profile → Delete Account). You may also contact us to exercise any other rights you have over your personal information, including access, correction, or objection to processing.</p>
+      <p>You can delete your account and all associated data at any time directly from within the app (Profile → Delete Account), or by emailing us from the address you signed up with. Our <a href="/delete-account/">account deletion page</a> explains both routes and exactly what is removed. You may also contact us to exercise any other rights you have over your personal information, including access, correction, or objection to processing.</p>
 
       <h2>Data retention</h2>
-      <p>We retain your data for as long as your account is active. When you delete your account, your profile, expenses, categories and usage records are deleted from our database immediately and permanently, your login is removed so the account can no longer be used, and the receipts and profile photo held on your device are cleared. Deletion cannot be undone and there is no recovery window, so export a statement first if you want to keep a record.</p>
+      <p>We retain your data for as long as your account is active. When you delete your account, your profile, expenses, categories and usage records are deleted from our database immediately and permanently, your login is removed so the account can no longer be used, and the receipts and profile photo held on your device are cleared. Deletion cannot be undone and there is no recovery window, so export a statement first if you want to keep a record. If you ask us by email instead, we delete the same data within 7 business days of confirming the request with you.</p>
       <p>Analytics events already sent to PostHog are not tied to your account after deletion, because they are linked only to an account ID that no longer resolves to a person.</p>
       <p>Sentry keeps crash and error reports for up to 90 days, after which they're deleted automatically.</p>
 
@@ -308,7 +319,7 @@
 
       <h2>POPIA compliance</h2>
       <p>Stache is committed to complying with the Protection of Personal Information Act (POPIA) of South Africa. For the purposes of POPIA, Waxwings Holdings (Pty) Ltd, which operates Stache, is the "responsible party" for your personal information. We process personal information lawfully, only for the purposes described in this policy, and take reasonable technical and organisational measures to keep it secure. You can access, correct, or delete your information at any time. Complaints can be directed to South Africa's Information Regulator.</p>
-      <p>Because Supabase (Germany, EU), Google Gemini, RevenueCat (US), PostHog (US), Sentry (EU) and Resend process data outside South Africa, your personal information is transferred abroad as described above. We rely on these providers' own contractual and technical safeguards for those transfers.</p>
+      <p>Because Supabase (Germany, EU), Google Gemini and Google Play (US), RevenueCat (US), PostHog (US), Sentry (EU) and Resend process data outside South Africa, your personal information is transferred abroad as described above. We rely on these providers' own contractual and technical safeguards for those transfers.</p>
 
       <h2>Contact us</h2>
       <p>If you have any questions about this Privacy Policy or how your data is handled, contact us at <a href="mailto:hello@stache.co.za">hello@stache.co.za</a>.</p>
@@ -333,7 +344,7 @@
       </div>
       <div class="foot-col">
         <h4>Legal</h4>
-        <a href="./privacy-policy.html">Privacy policy</a><a href="./terms-of-service.html">Terms of service</a>
+        <a href="./privacy-policy.html">Privacy policy</a><a href="./terms-of-service.html">Terms of service</a><a href="./delete-account/">Delete account</a>
       </div>
       <div class="foot-col">
         <h4>Contact</h4>
