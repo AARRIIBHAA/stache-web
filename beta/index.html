@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Join the free Stache beta: expense tracker for iPhone</title>
-<meta name="description" content="Stache is free on iPhone while we're in beta. Get TestFlight, tap Join the beta, and set up your budget. Every rand, every bank, one app." />
+<title>Get Stache: free on Android, free iPhone beta</title>
+<meta name="description" content="Stache is on Google Play for Android, and free on iPhone while we're in beta. Every rand, every bank, one app." />
 <link rel="canonical" href="https://stache.co.za/beta/" />
 <link rel="icon" href="../logo-icon.png" />
 <link rel="apple-touch-icon" href="../logo-icon.png" />
@@ -137,6 +137,7 @@
   .btn-quiet:hover { background: var(--surface-2); }
   .btn-mark { min-height: 36px; padding: 0 16px 0 10px; font-size: 15px; }
   .btn-mark img { height: 20px; width: 20px; display: block; }
+  .btn-accent.btn-mark img { filter: brightness(0); }   /* logo would vanish on the coral button */
   .btn-lg { min-height: 52px; font-size: 18px; width: 100%; }
 
   /* ───────── Hero ───────── */
@@ -144,7 +145,7 @@
   .kicker { font-size: 15px; line-height: 20px; font-weight: 500; color: var(--accent-text); margin-bottom: 12px; }
   h1 { font-size: 40px; line-height: 1.04; letter-spacing: -0.03em; }
   .sub { color: var(--muted); font-size: 18px; line-height: 26px; margin-top: 12px; max-width: 34ch; }
-  .cta { margin-top: 24px; }
+  .cta { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; }
   .note { color: var(--muted); font-size: 15px; line-height: 20px; margin-top: 12px; text-align: center; }
 
   .hero-copy > * { animation: rise var(--t-enter) var(--ease) both; }
@@ -304,21 +305,22 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
       <a href="/#faq">FAQ</a>
       <a href="../support.html">Support</a>
     </div>
-    <a class="btn btn-quiet btn-mark" href="https://testflight.apple.com/join/nb71QAQV" data-beta-join="nav"><img src="../logo-icon.png" alt="" aria-hidden="true" />Join the beta</a>
+    <a class="btn btn-accent btn-mark" href="#get"><img src="../logo-icon.png" alt="" aria-hidden="true" />Get Stache</a>
   </div>
 </nav>
 
 <!-- Hero -->
-<header class="hero">
+<header class="hero" id="get">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="kicker">TestFlight beta</p>
-      <h1>Join the free Stache beta</h1>
-      <p class="sub">Free on iPhone while we're in beta. Every rand, every bank, one app.</p>
+      <p class="kicker">iPhone and Android</p>
+      <h1>Get Stache, free</h1>
+      <p class="sub">On Google Play for Android, and free on iPhone while we're in beta. Every rand, every bank, one app.</p>
       <div class="cta">
-        <a class="btn btn-accent btn-lg" href="https://testflight.apple.com/join/nb71QAQV" data-beta-join="hero">Join the beta</a>
+        <a class="btn btn-accent btn-lg" href="https://testflight.apple.com/join/nb71QAQV" data-beta-join="hero">iPhone: join the beta</a>
+        <a class="btn btn-accent btn-lg" href="https://play.google.com/store/apps/details?id=com.getspendly.spendly" data-play-store="hero">Android: get it on Google Play</a>
       </div>
-      <p class="note">iPhone only for now. Android is next.</p>
+      <p class="note">Android installs straight from Google Play. iPhone takes three quick steps below.</p>
     </div>
 
     <div class="shot">
@@ -339,8 +341,8 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
 <section id="how" class="join">
   <div class="wrap join-grid">
     <div class="join-head">
-      <h2>Three steps to get in</h2>
-      <p class="lead">On a computer? Open this page on your iPhone.</p>
+      <h2>Three steps on iPhone</h2>
+      <p class="lead">On a computer? Open this page on your iPhone. On Android? Skip these and <a class="link" href="https://play.google.com/store/apps/details?id=com.getspendly.spendly" data-play-store="steps">get Stache on Google Play</a>.</p>
     </div>
     <ol class="flow">
       <li>
@@ -404,6 +406,15 @@ document.querySelectorAll('a[data-beta-join]').forEach(function (a) {
   a.addEventListener('click', function () {
     // sendBeacon so the event survives the jump to TestFlight
     window.posthog && posthog.capture('beta_join_click', { location: a.getAttribute('data-beta-join') }, { transport: 'sendBeacon' });
+  });
+});
+</script>
+
+<script>
+document.querySelectorAll('a[data-play-store]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    // sendBeacon so the event survives the jump to Google Play
+    window.posthog && posthog.capture('play_store_click', { location: a.getAttribute('data-play-store') }, { transport: 'sendBeacon' });
   });
 });
 </script>

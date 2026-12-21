@@ -137,6 +137,7 @@
   .btn-accent { background: var(--accent); color: var(--on-accent); }
   .btn-mark { padding: 8px 20px 8px 12px; }
   .btn-mark img { height: 20px; width: 20px; display: block; }
+  .btn-accent.btn-mark img { filter: brightness(0); }   /* logo would vanish on the coral button */
   .btn-accent:hover { opacity: .92; }
   .btn-quiet { background: var(--surface); color: var(--text); box-shadow: var(--e1), 0 0 0 1px var(--ring); }
   .btn-quiet:hover { background: var(--surface-2); }
@@ -215,7 +216,7 @@
       <a href="/#faq">FAQ</a>
       <a href="/#about">About</a>
     </div>
-    <a class="btn btn-quiet btn-mark" href="/beta/"><img src="/logo-icon.png" alt="" aria-hidden="true" />Join the free beta</a>
+    <a class="btn btn-accent btn-mark" href="/beta/"><img src="/logo-icon.png" alt="" aria-hidden="true" />Get Stache</a>
   </div>
 </nav>
 
@@ -227,7 +228,7 @@
       <p class="subtitle">The link may be old or mistyped. Everything else is still where you left it.</p>
       <div class="nf-actions">
         <a class="btn btn-quiet" href="/">Home</a>
-        <a class="btn btn-accent" href="/beta/">Join the free beta</a>
+        <a class="btn btn-accent" href="/beta/">Get Stache</a>
       </div>
     </div>
   </div>
@@ -258,7 +259,7 @@
     </div>
     <div class="foot-bottom">
       <span>&copy; 2026 Stache, a service of Waxwings Holdings (Pty) Ltd.</span>
-      <a href="/beta/">Join the free beta</a>
+      <a href="/beta/">Get Stache</a>
     </div>
   </div>
 </footer>
