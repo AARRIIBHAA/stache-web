@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Stache: Expense Tracker &amp; Receipt Scanner for South Africa</title>
-<meta name="description" content="Track every rand across every bank, card and cash. Snap a till slip or type it in 10 seconds. No bank logins. Free iPhone beta, built in South Africa." />
+<meta name="description" content="Track every rand across every bank, card and cash. Snap a till slip or type it in 10 seconds. No bank logins. On Google Play, with a free iPhone beta. Built in South Africa." />
 <link rel="canonical" href="https://stache.co.za/" />
 <link rel="icon" href="./logo-icon.png" />
 <link rel="apple-touch-icon" href="./logo-icon.png" />
@@ -398,7 +398,7 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
     {
       "@type": "MobileApplication",
       "name": "Stache",
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS, Android",
       "applicationCategory": "FinanceApplication",
       "description": "Expense tracker and receipt scanner for South Africa. Log spending across every bank, card and cash, with category budgets and AI insights. No bank logins.",
       "url": "https://stache.co.za/",
@@ -437,9 +437,9 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
       <p class="sub">Stache logs every rand you spend, across every bank and card you use. Snap a receipt or type it in ten seconds. One clean ledger, and no more guessing where it all went.</p>
       <div class="hero-actions">
         <a class="btn btn-accent btn-lg" href="/beta/">Join the free beta</a>
-        <a class="btn btn-quiet btn-lg" href="#how">See how it works</a>
+        <a class="btn btn-quiet btn-lg" href="https://play.google.com/store/apps/details?id=com.getspendly.spendly" data-play-store="hero">Get it on Google Play</a>
       </div>
-      <p class="hero-note">Free iPhone beta, open now. Built in South Africa, in rands.</p>
+      <p class="hero-note">Free on Android now, with a free iPhone beta. Built in South Africa, in rands.</p>
     </div>
 
     <div class="device">
@@ -598,7 +598,7 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Unlimited receipt scans</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Unlimited AI insights</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Unlimited monthly statements</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Cancel any time from your Apple ID</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Cancel any time from your Apple ID or Google Play</li>
         </ul>
       </div>
 
@@ -624,11 +624,11 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
       </details>
       <details>
         <summary>Is there an Android version?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <p>Not yet. Stache is iOS only for now. Building one app properly beats shipping two badly, and Android is the obvious next step rather than a maybe.</p>
+        <p>Yes. Stache is on Google Play now: <a href="https://play.google.com/store/apps/details?id=com.getspendly.spendly" data-play-store="faq">get it for Android</a>. On iPhone it's a free TestFlight beta until it reaches the App Store.</p>
       </details>
       <details>
         <summary>How do I cancel Premium?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <p>Through your Apple ID subscription settings, any time, in a few taps. There is no retention flow to argue with and no phone call to make. You keep Premium until the end of the period you've already paid for, then drop back to the free plan with all your data intact.</p>
+        <p>Through your Apple ID subscription settings on iPhone, or Subscriptions in Google Play on Android, any time, in a few taps. There is no retention flow to argue with and no phone call to make. You keep Premium until the end of the period you've already paid for, then drop back to the free plan with all your data intact.</p>
       </details>
       <details>
         <summary>What happens if I delete my account?<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
@@ -714,6 +714,15 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
   m.addEventListener('click', function () { set(false); });
   y.addEventListener('click', function () { set(true); });
 })();
+</script>
+
+<script>
+document.querySelectorAll('a[data-play-store]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    // sendBeacon so the event survives the jump to Google Play
+    window.posthog && posthog.capture('play_store_click', { location: a.getAttribute('data-play-store') }, { transport: 'sendBeacon' });
+  });
+});
 </script>
 
 </body>
