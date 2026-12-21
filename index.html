@@ -273,6 +273,9 @@
   .included li { display: flex; gap: 12px; align-items: flex-start; font-size: 18px; line-height: 1.4; }
   .included svg { flex: none; width: 20px; height: 20px; margin-top: 2px; color: var(--muted); }
   .price-card .btn { width: 100%; margin-top: 32px; }
+  .price-card .btn + .btn { margin-top: 12px; }
+  .price-lead { color: var(--muted); font-size: 18px; line-height: 26px; max-width: 40ch; margin: 16px auto 0; }
+  .price-lead b { color: var(--text); font-weight: 500; }
   .price-free { color: var(--muted); font-size: 16px; margin-top: 24px; }
   .price-free b { color: var(--text); font-weight: 500; }
 
@@ -440,7 +443,7 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
         <a class="btn btn-accent btn-lg" href="/beta/">iPhone: free beta</a>
         <a class="btn btn-accent btn-lg" href="https://play.google.com/store/apps/details?id=com.getspendly.spendly" data-play-store="hero">Android: Google Play</a>
       </div>
-      <p class="hero-note">Free on Android now, with a free iPhone beta. Built in South Africa, in rands.</p>
+      <p class="hero-note">No bank logins. Free to start. Built in South Africa, in rands.</p>
     </div>
 
     <div class="device">
@@ -582,7 +585,8 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
 <!-- Pricing -->
 <section id="pricing">
   <div class="wrap pricing">
-    <h2>One price, everything included</h2>
+    <h2>Free to start. Premium when you want more.</h2>
+    <p class="price-lead">The <b>Free</b> plan gives you five receipt scans, two AI insights and one statement, with no card needed. Premium unlocks everything:</p>
 
     <div class="price-card">
       <div class="toggle" role="tablist" aria-label="Billing period">
@@ -603,10 +607,9 @@ posthog.init('phc_Bkx5zXfyRfYHWXsUU7VvjPZviLVkZ6yMBNFvFYRPK2xP', {
         </ul>
       </div>
 
-      <a class="btn btn-accent btn-lg" href="/beta/">Get Stache</a>
+      <a class="btn btn-accent btn-lg" href="/beta/">iPhone: free beta</a>
+      <a class="btn btn-accent btn-lg" href="https://play.google.com/store/apps/details?id=com.getspendly.spendly" data-play-store="pricing">Android: Google Play</a>
     </div>
-
-    <p class="price-free">There's a <b>Free</b> plan too: five receipt scans, two AI insights and one statement, at no cost and with no card.</p>
   </div>
 </section>
 
